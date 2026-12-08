@@ -16,9 +16,9 @@ jobs:
         with:
           submodules: recursive
       - name: Install Foundry
-        uses: foundry-rs/foundry-toolchain@v1
+        uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf # v1.9.2
         with:
-          version: stable
+          version: v1.3.6
       - name: Install pre-commit
         run: pip install pre-commit
       - name: Run pre-commit

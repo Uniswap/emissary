@@ -50,9 +50,6 @@ contract GenericKeyManager {
     using IdLib for ResetPeriod;
     using DynamicArrayLib for DynamicArrayLib.DynamicArray;
 
-    /// @notice Maximum number of keys allowed per account (due to 256-bit signer bitmap)
-    uint256 public constant MAX_KEYS_PER_ACCOUNT = 256;
-
     /// @notice Registry of authorized keys for each account
     /// @dev account => keyHash => Key
     mapping(address account => mapping(bytes32 keyHash => Key key)) public keys;
